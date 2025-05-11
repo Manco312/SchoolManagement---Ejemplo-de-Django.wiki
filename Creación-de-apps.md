@@ -37,3 +37,11 @@ git push -u origin main
 Con ese comando push ya logramos subir todos los cambios al repositorio de GitHub.
 
 **Nota:** Recordar realizar más commits y push a medida que siguen el tutorial.
+
+# Crear una App
+
+Las apps en Django representan los componentes de la Aplicación Web que vamos a crear. Por ahora solo tengamos un componente, que será el de registro de escuelas y estudiantes. Llamemoslo **studentreg**. Para crear la app ejecutamos el siguiente comando en la consola (estando en la carpeta del proyecto).
+
+```
+py manage.py startapp studentreg
+```
