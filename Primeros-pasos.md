@@ -13,3 +13,34 @@ Además, tiene una base SQLite3 integrada que se construye Code First.
 Usaremos como sistema de control de versiones a Git integrado con GitHub.
 
 Mi objetivo con este curso es hacer algo bastante general, por tanto no entraré en muchos detalles y mostraré lo más importante.
+
+# Prerrequisitos
+
+Instalar python y pip.
+
+# Instalar Django
+
+En la consola pones:
+
+```
+pip install django
+```
+
+# Crear un proyecto de Django
+
+En la consola viajamos hasta donde queremos crear el proyecto y colocamos:
+
+```
+py -m django startproject schoolmanagement
+```
+
+Para probar que todo haya salido bien
+
+```
+cd schoolmanagement
+py manage.py runserver
+```
+
+Ahora vamos a [http://localhost:8000/](http://localhost:8000/).
+
+**Nota:** Cambiemosle el nombre a la carpeta del proyecto y le ponemos schoolmanagementproject porque dentro hay una carpeta llamada igual.
