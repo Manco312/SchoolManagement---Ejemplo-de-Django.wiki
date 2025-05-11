@@ -35,3 +35,5 @@ git push -u origin main
 ```
 
 Con ese comando push ya logramos subir todos los cambios al repositorio de GitHub.
+
+**Nota:** Recordar realizar más commits y push a medida que siguen el tutorial.
