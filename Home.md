@@ -1,4 +1,4 @@
-¡Esta es la Wiki de School Management!
+# ¡Esta es la Wiki de School Management!
 
 ***
 
