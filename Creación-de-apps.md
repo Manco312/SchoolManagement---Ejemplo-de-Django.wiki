@@ -2,5 +2,5 @@ Antes que nada, vamos a hacer migraciones (más adelante explico para qué es es
 
 ```
 py manage.py migrate
-``
+```
 
