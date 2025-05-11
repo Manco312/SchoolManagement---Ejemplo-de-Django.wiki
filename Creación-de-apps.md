@@ -45,3 +45,17 @@ Las apps en Django representan los componentes de la Aplicación Web que vamos a
 ```
 py manage.py startapp studentreg
 ```
+
+Luego, registremos la app en el archivo settings.py de la carpeta schoolmanagement. Modificamos así la parte de apps del archivo:
+
+```
+INSTALLED_APPS = [
+    'django.contrib.admin',
+    'django.contrib.auth',
+    'django.contrib.contenttypes',
+    'django.contrib.sessions',
+    'django.contrib.messages',
+    'django.contrib.staticfiles',
+    'studentreg', # Custom app para registro de estudiantes
+]
+```
