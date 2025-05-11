@@ -4,3 +4,34 @@ Antes que nada, vamos a hacer migraciones (más adelante explico para qué es es
 py manage.py migrate
 ```
 
+# Git & GitHub
+
+Ahora, antes de continuar la creación de Apps de Django, vamos a crear el repositorio local con git. Para ello tienes que tener instalado [git](https://git-scm.com).
+
+Para iniciar el repositorio local, realizar el siguiente comando:
+
+```
+git init
+```
+
+Luego, para mandar todos los cambios a la Staging Area, realizar el siguiente comando:
+
+```
+git add .
+```
+
+Luego, para hacer nuestro primer commit al repositorio local, realizamos el siguiente comando:
+
+```
+git commit -m "ADD: Primer Commit"
+```
+
+Ahora, tenemos que conectar nuestro repositorio en línea. Para ello creamos un repositorio nuevo en GitHub y lo conectamos de la siguiente manera (**le debes cambiar el link por el link de tu repositorio remoto**):
+
+```
+git remote add origin https://github.com/Manco312/SchoolManagement---Ejemplo-de-Django.git
+git branch -M main
+git push -u origin main
+```
+
+Con ese comando push ya logramos subir todos los cambios al repositorio de GitHub.
